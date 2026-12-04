@@ -114,6 +114,7 @@ A list of tools, scripts, libraries, examples & other resources related to the G
 ## Online Tools
 
 - [EzGif](https://ezgif.com/) - Online GIF maker and image editor.
+- [GIF Alpha](https://gifalpha.com/) - Free GIF background remover that runs entirely in the browser; the cutout exports as GIF, APNG or animated WebP.
 
 ## Community
 
