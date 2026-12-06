@@ -114,6 +114,7 @@ A list of tools, scripts, libraries, examples & other resources related to the G
 ## Online Tools
 
 - [EzGif](https://ezgif.com/) - Online GIF maker and image editor.
+- [GIF frame disposal readback](https://kit.chcbz.net/tools/gif-frame-disposal-readback/) - Read frame rectangles and graphic control disposal methods from a GIF locally, without uploading it.
 
 ## Community
 
