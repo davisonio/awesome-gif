@@ -114,6 +114,7 @@ A list of tools, scripts, libraries, examples & other resources related to the G
 ## Online Tools
 
 - [EzGif](https://ezgif.com/) - Online GIF maker and image editor.
+- [Tweenslop Maker](https://tweenslopmaker.com/gif) - Browser GIF and short video maker for looping animations with 16 motion presets, sticker borders, and no watermark.
 
 ## Community
 
