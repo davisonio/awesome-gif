@@ -114,6 +114,7 @@ A list of tools, scripts, libraries, examples & other resources related to the G
 ## Online Tools
 
 - [EzGif](https://ezgif.com/) - Online GIF maker and image editor.
+- [BopMotion Head Bop GIF Maker](https://bopmotion.com/head-bop-gif-maker) - Free browser-based BPM-synced headbop GIF generator with on-device face/pet cutout and `#00FF00` green screen export. ([source](https://github.com/hyai-dev/headbop-engine))
 
 ## Community
 
