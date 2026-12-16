@@ -114,6 +114,7 @@ A list of tools, scripts, libraries, examples & other resources related to the G
 ## Online Tools
 
 - [EzGif](https://ezgif.com/) - Online GIF maker and image editor.
+- [ThumbBlitz Text to GIF Maker](https://thumbblitz.com/text-to-gif-maker/) - Type one line and export a looping text GIF in the browser; no account, no watermark, nothing uploaded.
 
 ## Community
 
