@@ -113,6 +113,7 @@ A list of tools, scripts, libraries, examples & other resources related to the G
 
 ## Online Tools
 
+- [Doodraw Line Boil Generator](https://doodraw.com/line-boil-generator/) - Free browser tool that turns drawn, typed or dropped line art into a looping GIF or APNG where the lines wiggle like hand-traced animation, with an optional transparent background. Exports carry a small doodraw.com mark.
 - [EzGif](https://ezgif.com/) - Online GIF maker and image editor.
 
 ## Community
