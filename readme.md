@@ -115,6 +115,7 @@ A list of tools, scripts, libraries, examples & other resources related to the G
 
 - [EzGif](https://ezgif.com/) - Online GIF maker and image editor.
 
+- [UMD Video to GIF Maker](https://umd.designoasisco.com/tools/video-to-gif) - Free online tool to convert video clips into GIFs in the browser, with no uploads or accounts required.
 ## Community
 
 - [Giphy.com](https://giphy.com)
