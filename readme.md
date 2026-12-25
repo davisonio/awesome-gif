@@ -114,6 +114,7 @@ A list of tools, scripts, libraries, examples & other resources related to the G
 ## Online Tools
 
 - [EzGif](https://ezgif.com/) - Online GIF maker and image editor.
+- [TwitterGIF](https://twittergif.com/twitter-gif-downloader) - Rebuild animated GIFs from the MP4 files served by public Twitter/X posts, with an in-browser preview. `Freemium`
 
 ## Community
 
