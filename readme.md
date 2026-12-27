@@ -114,6 +114,7 @@ A list of tools, scripts, libraries, examples & other resources related to the G
 ## Online Tools
 
 - [EzGif](https://ezgif.com/) - Online GIF maker and image editor.
+- [ShutterSplit](https://kkm6744.github.io/shutter-split/) - Turn two still images into a looping before-and-after GIF in the browser. ([source](https://github.com/kkm6744/shutter-split), [example](https://raw.githubusercontent.com/kkm6744/shutter-split/v1.1.0/media/demo.gif))
 
 ## Community
 
