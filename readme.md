@@ -114,6 +114,7 @@ A list of tools, scripts, libraries, examples & other resources related to the G
 ## Online Tools
 
 - [EzGif](https://ezgif.com/) - Online GIF maker and image editor.
+- [GifSizer](https://gifsizer.com) - Browser-local Gifsicle-WASM toolkit with binary-search target-KB fitting, multi-core Web Worker batch ZIP, 32px dark/light emoji preview, and Telegram VP9 alpha export; zero uploads.
 
 ## Community
 
