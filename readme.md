@@ -53,6 +53,7 @@ A list of tools, scripts, libraries, examples & other resources related to the G
 - [Kap](https://getkap.co/) - Beautiful open-source app to capture your screen and export to GIF.
 - [gifski](https://github.com/ImageOptim/gifski) - High-quality GIF encoder based on libimagequant.
 - [Gifcurry](https://github.com/lettier/gifcurry) - Open-source, Haskell-built editor for GIF makers.
+- [TabRetake](https://github.com/gnawbit/tabretake) - Record repeatable demo GIFs and vertical videos from JSON steps, with retake repair for AI agents.
 
 ## Libraries
 
