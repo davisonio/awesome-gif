@@ -114,6 +114,7 @@ A list of tools, scripts, libraries, examples & other resources related to the G
 ## Online Tools
 
 - [EzGif](https://ezgif.com/) - Online GIF maker and image editor.
+- [ExactGIF](https://exactgif.com/) - Converts video to a GIF under a chosen file size limit while keeping selected settings locked.
 
 ## Community
 
