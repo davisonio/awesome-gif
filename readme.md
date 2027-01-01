@@ -114,6 +114,7 @@ A list of tools, scripts, libraries, examples & other resources related to the G
 ## Online Tools
 
 - [EzGif](https://ezgif.com/) - Online GIF maker and image editor.
+- [WOBverse](https://wobverse.com/en/) - Free browser photo animator and editor that processes images on-device with no signup and exports animated GIF (up to 256 colors, palette, dithering, and frame disposal controls), APNG, WebP, AVIF, WebM, and MP4.
 
 ## Community
 
